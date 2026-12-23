@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work For Us | The Hot Beans</title>
+<link rel="stylesheet" type="text/css" href="Unit6_Style.css">
+<script src="Scripts/WorkForUs.js"></script>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="Hot Beans logo">
+  <div class="brand">
+    <p>All text copyright &copy; The Hot Beans 2026</p>
+  </div>
+</header>
+
+<nav aria-label="Main">
+  <ul>
+   <li><a href="index.html">Home</a></li>
+    <li><a href="CompanyProfile.html">Company Profile</a></li>
+    <li><a href="Employees.html">Employees</a></li>
+    <li><a href="CurrentVacancies.html">Current Vacancies</a></li>
+    <li><a href="WorkForUs.html" aria-current="page">Work For Us</a></li>
+    <li><a href="UsefulLinks.html">Useful Links</a></li>
+  </ul>
+</nav>
+
+
+<main>
+  <section class="panel">
+    <h2>Work For The Hot Beans Company</h2>
+    <p class="lead">Please complete the following online application form. All fields marked with a * are required.</p>
+
+    <form name="VacancyApplicationForm" action="ThankYou.html" method="get" onsubmit="return ValidateVacancyForm()">
+      <div class="field"><label for="fname">* First Name:</label>
+        <input type="text" id="fname" name="fname">
+        <span id="fNameError" class="Error"></span></div>
+
+      <div class="field"><label for="sname">* Last Name:</label>
+        <input type="text" id="sname" name="sname">
+        <span id="sNameError" class="Error"></span></div>
+
+      <div class="field"><label>* Are you a UK resident?</label>
+        <div class="radios">
+          <input type="radio" id="ukResidentYes" name="ukResident" value="Yes"> <label for="ukResidentYes">Yes</label>
+          <input type="radio" id="ukResidentNo" name="ukResident" value="No"> <label for="ukResidentNo">No</label>
+        </div>
+        <span id="ukResidentError" class="Error"></span></div>
+
+      <div class="field"><label for="telNo">* Telephone contact details:</label>
+        <input type="tel" id="telNo" name="telNo">
+        <span id="telNoError" class="Error"></span></div>
+
+      <div class="field"><label for="JobType">* Select the job:</label>
+        <select name="JobType" id="JobType">
+          <option value="">-- Choose a job --</option>
+          <option value="Junior Web Developer">Junior Web Developer</option>
+          <option value="Graphic/Web Designer">Graphic/Web Designer</option>
+          <option value="Solutions/Technical Architect">Solutions/Technical Architect</option>
+          <option value="Web Project Manager">Web Project Manager</option>
+          <option value="Quality Assurance (QA) Tester">Quality Assurance (QA) Tester</option>
+          <option value="Apprentice Web Developer">Apprentice Web Developer</option>
+        </select>
+        <span id="JobTypeError" class="Error"></span></div>
+
+      <div class="field"><label for="txtAnyOtherInfo">Other information to support your application:</label>
+        <textarea id="txtAnyOtherInfo" name="txtAnyOtherInfo" rows="4"></textarea></div>
+
+      <button type="submit">Apply Now</button>
+    </form>
+  </section>
+
+  <aside class="media" aria-label="Featured video">
+    <video src="video.mp4" autoplay muted loop playsinline></video>
+  </aside>
+</main>
+
+
+<!-- Footer: social media links -->
+<footer class="socialFooter">
+  <p>Follow The Hot Beans</p>
+  <div class="socialLinks">
+    <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="The Hot Beans on LinkedIn"><img src="Linkedin.png" alt="LinkedIn logo" /></a>
+    <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="The Hot Beans on Facebook"><img src="facebook.png" alt="Facebook logo" /></a>
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="The Hot Beans on Instagram"><img src="instagram.png" alt="Instagram logo" /></a>
+  </div>
+  <p>&copy; 2026 The Hot Beans</p>
+</footer>
+
+</body>
+</html>
